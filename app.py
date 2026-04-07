@@ -97,7 +97,7 @@ st.markdown("""
 /* Title */
 .hero-title {
     text-align: center;
-    font-size: 3rem;
+    font-size: clamp(3.2rem, 8vw, 5rem);
     font-weight: 900;
     background: linear-gradient(90deg, #e50914, #ff6b6b, #ffd700);
     -webkit-background-clip: text;
@@ -226,7 +226,7 @@ with st.sidebar:
 # ─────────────────────────────────────────────
 # MAIN
 # ─────────────────────────────────────────────
-st.markdown('<p class="hero-title">||> 🎬 CineMatch <||</p>', unsafe_allow_html=True)
+st.markdown('<p class="hero-title"> 🎬 CINE MATCH </p>', unsafe_allow_html=True)
 st.markdown('<p class="hero-sub"> · Powered by content-based filtering</p>', unsafe_allow_html=True)
 
 # ── Load pre-built model data ──
